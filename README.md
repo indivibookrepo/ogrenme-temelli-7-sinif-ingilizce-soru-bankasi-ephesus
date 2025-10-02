@@ -1,0 +1,1 @@
+# ogrenme-temelli-7-sinif-ingilizce-soru-bankasi-ephesus
